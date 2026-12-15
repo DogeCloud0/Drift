@@ -1,0 +1,2 @@
+pymobiledevice3
+tkintermapview==1.29

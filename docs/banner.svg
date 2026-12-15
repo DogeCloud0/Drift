@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 216" role="img" aria-label="Drift — GPS simulation for personal devices">
+<defs><pattern id="grid" width="85" height="56" patternUnits="userSpaceOnUse" patternTransform="rotate(-19)"><path d="M0 0H85V56H0Z M25 0V56" fill="none" stroke="#2b3750" stroke-width="1.4"/></pattern>
+<linearGradient id="fade"><stop stop-color="#101623"/><stop offset="1" stop-color="#101623" stop-opacity="0"/></linearGradient></defs>
+<rect width="1000" height="216" rx="22" fill="#111a2a"/><rect x="310" width="690" height="216" rx="22" fill="url(#grid)"/><rect x="310" width="380" height="216" fill="url(#fade)"/>
+<path stroke="#7665ff" d="M525 163L625 128Q651 118 661 133L683 159Q695 175 717 166L799 137Q815 131 807 110L793 75L910 36" fill="none" stroke-width="7" stroke-linecap="round"/>
+<g fill="#111a2a" stroke="#59e6d2" stroke-width="6"><circle cx="525" cy="163" r="9"/><circle cx="793" cy="75" r="9"/><circle cx="910" cy="36" r="11"/></g>
+<circle cx="910" cy="36" r="27" fill="#59e6d2" opacity=".15"/><circle cx="85" cy="96" r="38" fill="#50e3cf"/><path fill="#101623" d="M85 69L105 115L85 103L65 115Z"/>
+<g font-family="Helvetica,Arial,sans-serif"><text x="142" y="121" font-size="74" font-weight="700" fill="white" letter-spacing="-3">Drift</text><text x="51" y="169" font-size="21" fill="#becbe2">GPS simulation for personal devices</text></g></svg>

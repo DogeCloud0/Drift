@@ -1,0 +1,9 @@
+{
+  "folders": [{"path": "."}],
+  "settings": {
+    "files.exclude": {"**/.build": true, "**/.venv": true, "**/__pycache__": true, "**/xcuserdata": true},
+    "editor.rulers": [100],
+    "markdown.preview.breaks": false
+  },
+  "extensions": {"recommendations": ["swiftlang.swift-vscode", "ms-python.python", "redhat.java"]}
+}

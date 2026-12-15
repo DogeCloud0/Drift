@@ -1,0 +1,496 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01524967C32F64B7C8F4078C /* AppIcon29x29.png in Resources */ = {isa = PBXBuildFile; fileRef = 0F3653A5D7560F5229EDF80C /* AppIcon29x29.png */; };
+		07252FCFC030559B09A62510 /* AppModel+CellularHandoff.swift in Sources */ = {isa = PBXBuildFile; fileRef = F85B716BB2D65F40BE37DF33 /* AppModel+CellularHandoff.swift */; };
+		0BC746DF3C867CE52D832F24 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA4B89D801B76078829E11C6 /* RootView.swift */; };
+		0CBD832ED73B43C869DB2ED9 /* MapSpoofView+Content.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27C97ED68303547B06424000 /* MapSpoofView+Content.swift */; };
+		123A97DF75583260A1C115EC /* AppIcon20x20@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = D2627BEF0F58AB8D41E85940 /* AppIcon20x20@3x.png */; };
+		1D1B314ED2823C467CBB523E /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 533373357EA32AC5647CDB85 /* AppModel.swift */; };
+		1F7923D62FB8322D4487D43F /* AppModel+DeviceSetup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DAC0C231AAF73177E016862 /* AppModel+DeviceSetup.swift */; };
+		2BEE27B0CC4EED4999C0EE02 /* AppIcon60x60@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 1DE0309E107705D822AE7A20 /* AppIcon60x60@3x.png */; };
+		3F45DEC9EA5442215E09C6D8 /* CellularStartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CCF75524A4CFFDF779627E /* CellularStartView.swift */; };
+		47F2A38E286A38ADEE8AFA8A /* AppIcon40x40@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 024775DD689185BA33799DD9 /* AppIcon40x40@3x.png */; };
+		4AA508441457FB0015F92B91 /* PairingFileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 441EFEF49AFA11212E95EC83 /* PairingFileStore.swift */; };
+		4E4B2DA463F8C8D99C696306 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 96AB391AA882928890A3CF8B /* Foundation.framework */; };
+		4F6B3F00052DF611F70B44DD /* AppModel+Pairing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F3436A4D133B7A5CB3237F9 /* AppModel+Pairing.swift */; };
+		59B23BB8FCF78D56C39FD69A /* MapSpoofView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5B042AA6F24231ECEFA02C8 /* MapSpoofView.swift */; };
+		6871081D40D604F770169771 /* MapSpoofView+Behavior.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2826A86E3D573821C45E3A8C /* MapSpoofView+Behavior.swift */; };
+		6A27CB3E5EC68C09638D20C0 /* DeveloperImageStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81A3539C3432AD8702DE44F4 /* DeveloperImageStore.swift */; };
+		6C410C6615A464990E1E3F10 /* AppIcon40x40@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 4B258B9E998D0B87743A2A10 /* AppIcon40x40@2x.png */; };
+		6CC5960257D22F50288A56EC /* SimulationNotificationMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F291728699AEF7CBA31FF50 /* SimulationNotificationMonitor.swift */; };
+		6CE09DC0B4EBA1BCAD919C05 /* WaypointApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C65A5D5EC3455B7F2858F70 /* WaypointApp.swift */; };
+		6D61D023AD7494F504C7C977 /* PlaceSearchController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13AD8E2948AC1A281F60B18A /* PlaceSearchController.swift */; };
+		71B60BEB1561EA612FD0FA4B /* AppIcon60x60@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = EA595F051B65A115C00CE817 /* AppIcon60x60@2x.png */; };
+		790C5B9F2D0C9FF5A698699A /* AppIcon29x29@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 346F9123901700BF4C5E4B1B /* AppIcon29x29@3x.png */; };
+		7B84F7E566EF293CC4722A2F /* CellularStartView+Presentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ADF4A4A66F5E8180377C97F /* CellularStartView+Presentation.swift */; };
+		7DD2F4F8257A39DD87D8D673 /* AppIcon76x76@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DEDF6D65324EA85ACB2A475B /* AppIcon76x76@2x.png */; };
+		802EBB327BD197F8E8F1DB88 /* SimulationEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = D44052EAD7137DEFD74D47B4 /* SimulationEvent.swift */; };
+		8B1CC4C0DB20741E1AEF090B /* CellularPathMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87E39FDAE22AECD201EA9B71 /* CellularPathMonitor.swift */; };
+		8D4522CFDBAE6B73EA48182C /* MapSpoofView+Controls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37547ABEF54A3AA5EB5DC76E /* MapSpoofView+Controls.swift */; };
+		9A4F63C1FD90812A4A150245 /* AppIcon40x40.png in Resources */ = {isa = PBXBuildFile; fileRef = 46F3F5EA120347BFBEA0AFD5 /* AppIcon40x40.png */; };
+		9E33EB0E6839FF53E9A32871 /* AppIcon83.5x83.5@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = E9C8CBD5034EB02B3B22CA8B /* AppIcon83.5x83.5@2x.png */; };
+		A5230B09941ACF9405DF5AD1 /* AppIcon20x20@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = D939A4DE5EE01BFC32FA4A4E /* AppIcon20x20@2x.png */; };
+		A5556574B9F9F83CBE2709D0 /* AppModel+Lifecycle.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEA2B9AAFE75FDEF393A6346 /* AppModel+Lifecycle.swift */; };
+		A76E99CC50D80A8B366BF091 /* AppIcon76x76.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D23780BBFBB4ECDEAD84567 /* AppIcon76x76.png */; };
+		AA2B0E1D7197F7D70092E3C3 /* CellularLaunchState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A39648E6625E8846F1C00161 /* CellularLaunchState.swift */; };
+		AC1458AF2CF0FE647A2BFBDF /* BackgroundKeepAlive.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4F0AB59DD704261B6687BC4 /* BackgroundKeepAlive.swift */; };
+		B16830CCAE052EC60A49A37A /* SetupState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B272544BBE822049F215B331 /* SetupState.swift */; };
+		BF322D46C4C9DF4808236FE0 /* SelectedCoordinate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A4E36C30896B5D55315CFD2 /* SelectedCoordinate.swift */; };
+		C1440D56F1AFB3392B267239 /* SetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EFC87EE4F56BBC46F22C125 /* SetupView.swift */; };
+		C2F2907C386E0112FAD87F06 /* CellularStartView+Actions.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC9C05497A3CBA62866C442A /* CellularStartView+Actions.swift */; };
+		C3BAE2F1BBB8246BA80D9E70 /* AppModel+GuidedLaunch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 348CA4E897443C7197E60DE9 /* AppModel+GuidedLaunch.swift */; };
+		C401173B33D040B32E8BBB5F /* AppIcon29x29@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 59CA3C1AE4FA0EA2413F1C76 /* AppIcon29x29@2x.png */; };
+		C5EEFBF21F821B1D5929D59F /* AppModel+GuidedStart.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF6087AC807A7DC8F4B92036 /* AppModel+GuidedStart.swift */; };
+		CE7F4715982CE416EC26DE63 /* DeviceBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86A3D6D57CF17848B7F08C4C /* DeviceBridge.swift */; };
+		D3D2F2FE6F23DD0A5277F8DD /* AppIcon20x20.png in Resources */ = {isa = PBXBuildFile; fileRef = D59CE1C5A92B47FACFB4032E /* AppIcon20x20.png */; };
+		EADA10D3B20780AE4D04D7E5 /* CellularHandoffState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 613818936CCDA95D0547FC1D /* CellularHandoffState.swift */; };
+		F807EFFB26FA57871EE84C42 /* AppModel+Simulation.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F40439B6202F80235567AA /* AppModel+Simulation.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		024775DD689185BA33799DD9 /* AppIcon40x40@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "AppIcon40x40@3x.png"; path = "Waypoint/AppIcons/AppIcon40x40@3x.png"; sourceTree = "<group>"; };
+		0F3653A5D7560F5229EDF80C /* AppIcon29x29.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = AppIcon29x29.png; path = Waypoint/AppIcons/AppIcon29x29.png; sourceTree = "<group>"; };
+		13AD8E2948AC1A281F60B18A /* PlaceSearchController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PlaceSearchController.swift; path = Waypoint/Services/PlaceSearchController.swift; sourceTree = "<group>"; };
+		1DE0309E107705D822AE7A20 /* AppIcon60x60@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "AppIcon60x60@3x.png"; path = "Waypoint/AppIcons/AppIcon60x60@3x.png"; sourceTree = "<group>"; };
+		1EFC87EE4F56BBC46F22C125 /* SetupView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SetupView.swift; path = Waypoint/Views/SetupView.swift; sourceTree = "<group>"; };
+		1F291728699AEF7CBA31FF50 /* SimulationNotificationMonitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SimulationNotificationMonitor.swift; path = Waypoint/Services/SimulationNotificationMonitor.swift; sourceTree = "<group>"; };
+		27C97ED68303547B06424000 /* MapSpoofView+Content.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "MapSpoofView+Content.swift"; path = "Waypoint/Views/MapSpoofView+Content.swift"; sourceTree = "<group>"; };
+		2826A86E3D573821C45E3A8C /* MapSpoofView+Behavior.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "MapSpoofView+Behavior.swift"; path = "Waypoint/Views/MapSpoofView+Behavior.swift"; sourceTree = "<group>"; };
+		2A4E36C30896B5D55315CFD2 /* SelectedCoordinate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SelectedCoordinate.swift; path = Waypoint/Models/SelectedCoordinate.swift; sourceTree = "<group>"; };
+		346F9123901700BF4C5E4B1B /* AppIcon29x29@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "AppIcon29x29@3x.png"; path = "Waypoint/AppIcons/AppIcon29x29@3x.png"; sourceTree = "<group>"; };
+		348CA4E897443C7197E60DE9 /* AppModel+GuidedLaunch.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "AppModel+GuidedLaunch.swift"; path = "Waypoint/App/AppModel+GuidedLaunch.swift"; sourceTree = "<group>"; };
+		37547ABEF54A3AA5EB5DC76E /* MapSpoofView+Controls.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "MapSpoofView+Controls.swift"; path = "Waypoint/Views/MapSpoofView+Controls.swift"; sourceTree = "<group>"; };
+		441EFEF49AFA11212E95EC83 /* PairingFileStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PairingFileStore.swift; path = Waypoint/Services/PairingFileStore.swift; sourceTree = "<group>"; };
+		453393235A67111FD941AB80 /* Drift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Drift.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		46F3F5EA120347BFBEA0AFD5 /* AppIcon40x40.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = AppIcon40x40.png; path = Waypoint/AppIcons/AppIcon40x40.png; sourceTree = "<group>"; };
+		4B258B9E998D0B87743A2A10 /* AppIcon40x40@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "AppIcon40x40@2x.png"; path = "Waypoint/AppIcons/AppIcon40x40@2x.png"; sourceTree = "<group>"; };
+		4C65A5D5EC3455B7F2858F70 /* WaypointApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WaypointApp.swift; path = Waypoint/App/WaypointApp.swift; sourceTree = "<group>"; };
+		533373357EA32AC5647CDB85 /* AppModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppModel.swift; path = Waypoint/App/AppModel.swift; sourceTree = "<group>"; };
+		59CA3C1AE4FA0EA2413F1C76 /* AppIcon29x29@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "AppIcon29x29@2x.png"; path = "Waypoint/AppIcons/AppIcon29x29@2x.png"; sourceTree = "<group>"; };
+		613818936CCDA95D0547FC1D /* CellularHandoffState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CellularHandoffState.swift; path = Waypoint/Models/CellularHandoffState.swift; sourceTree = "<group>"; };
+		6ADF4A4A66F5E8180377C97F /* CellularStartView+Presentation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "CellularStartView+Presentation.swift"; path = "Waypoint/Views/CellularStartView+Presentation.swift"; sourceTree = "<group>"; };
+		7F3436A4D133B7A5CB3237F9 /* AppModel+Pairing.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "AppModel+Pairing.swift"; path = "Waypoint/App/AppModel+Pairing.swift"; sourceTree = "<group>"; };
+		81A3539C3432AD8702DE44F4 /* DeveloperImageStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DeveloperImageStore.swift; path = Waypoint/Services/DeveloperImageStore.swift; sourceTree = "<group>"; };
+		86A3D6D57CF17848B7F08C4C /* DeviceBridge.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DeviceBridge.swift; path = Waypoint/Services/DeviceBridge.swift; sourceTree = "<group>"; };
+		87E39FDAE22AECD201EA9B71 /* CellularPathMonitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CellularPathMonitor.swift; path = Waypoint/Services/CellularPathMonitor.swift; sourceTree = "<group>"; };
+		8D23780BBFBB4ECDEAD84567 /* AppIcon76x76.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = AppIcon76x76.png; path = Waypoint/AppIcons/AppIcon76x76.png; sourceTree = "<group>"; };
+		95CCF75524A4CFFDF779627E /* CellularStartView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CellularStartView.swift; path = Waypoint/Views/CellularStartView.swift; sourceTree = "<group>"; };
+		96AB391AA882928890A3CF8B /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		9DAC0C231AAF73177E016862 /* AppModel+DeviceSetup.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "AppModel+DeviceSetup.swift"; path = "Waypoint/App/AppModel+DeviceSetup.swift"; sourceTree = "<group>"; };
+		A39648E6625E8846F1C00161 /* CellularLaunchState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CellularLaunchState.swift; path = Waypoint/Models/CellularLaunchState.swift; sourceTree = "<group>"; };
+		B272544BBE822049F215B331 /* SetupState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SetupState.swift; path = Waypoint/Models/SetupState.swift; sourceTree = "<group>"; };
+		BA4B89D801B76078829E11C6 /* RootView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RootView.swift; path = Waypoint/Views/RootView.swift; sourceTree = "<group>"; };
+		C0F40439B6202F80235567AA /* AppModel+Simulation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "AppModel+Simulation.swift"; path = "Waypoint/App/AppModel+Simulation.swift"; sourceTree = "<group>"; };
+		CC9C05497A3CBA62866C442A /* CellularStartView+Actions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "CellularStartView+Actions.swift"; path = "Waypoint/Views/CellularStartView+Actions.swift"; sourceTree = "<group>"; };
+		D2627BEF0F58AB8D41E85940 /* AppIcon20x20@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "AppIcon20x20@3x.png"; path = "Waypoint/AppIcons/AppIcon20x20@3x.png"; sourceTree = "<group>"; };
+		D44052EAD7137DEFD74D47B4 /* SimulationEvent.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SimulationEvent.swift; path = Waypoint/Models/SimulationEvent.swift; sourceTree = "<group>"; };
+		D59CE1C5A92B47FACFB4032E /* AppIcon20x20.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = AppIcon20x20.png; path = Waypoint/AppIcons/AppIcon20x20.png; sourceTree = "<group>"; };
+		D939A4DE5EE01BFC32FA4A4E /* AppIcon20x20@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "AppIcon20x20@2x.png"; path = "Waypoint/AppIcons/AppIcon20x20@2x.png"; sourceTree = "<group>"; };
+		DEA2B9AAFE75FDEF393A6346 /* AppModel+Lifecycle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "AppModel+Lifecycle.swift"; path = "Waypoint/App/AppModel+Lifecycle.swift"; sourceTree = "<group>"; };
+		DEDF6D65324EA85ACB2A475B /* AppIcon76x76@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "AppIcon76x76@2x.png"; path = "Waypoint/AppIcons/AppIcon76x76@2x.png"; sourceTree = "<group>"; };
+		E9C8CBD5034EB02B3B22CA8B /* AppIcon83.5x83.5@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "AppIcon83.5x83.5@2x.png"; path = "Waypoint/AppIcons/AppIcon83.5x83.5@2x.png"; sourceTree = "<group>"; };
+		EA595F051B65A115C00CE817 /* AppIcon60x60@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "AppIcon60x60@2x.png"; path = "Waypoint/AppIcons/AppIcon60x60@2x.png"; sourceTree = "<group>"; };
+		EF6087AC807A7DC8F4B92036 /* AppModel+GuidedStart.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "AppModel+GuidedStart.swift"; path = "Waypoint/App/AppModel+GuidedStart.swift"; sourceTree = "<group>"; };
+		F4F0AB59DD704261B6687BC4 /* BackgroundKeepAlive.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BackgroundKeepAlive.swift; path = Waypoint/Services/BackgroundKeepAlive.swift; sourceTree = "<group>"; };
+		F5B042AA6F24231ECEFA02C8 /* MapSpoofView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MapSpoofView.swift; path = Waypoint/Views/MapSpoofView.swift; sourceTree = "<group>"; };
+		F85B716BB2D65F40BE37DF33 /* AppModel+CellularHandoff.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "AppModel+CellularHandoff.swift"; path = "Waypoint/App/AppModel+CellularHandoff.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F42725EBEBFA1E083D20A39B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E4B2DA463F8C8D99C696306 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		009BAE8CB42064E6AD04CEF7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DF7C492F7DF05D89B165A1D3 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		08F67A927DDFC5D717F65375 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				453393235A67111FD941AB80 /* Drift.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		690AA3107267C9EC3C6C3AF4 = {
+			isa = PBXGroup;
+			children = (
+				08F67A927DDFC5D717F65375 /* Products */,
+				009BAE8CB42064E6AD04CEF7 /* Frameworks */,
+				F85B716BB2D65F40BE37DF33 /* AppModel+CellularHandoff.swift */,
+				9DAC0C231AAF73177E016862 /* AppModel+DeviceSetup.swift */,
+				348CA4E897443C7197E60DE9 /* AppModel+GuidedLaunch.swift */,
+				EF6087AC807A7DC8F4B92036 /* AppModel+GuidedStart.swift */,
+				DEA2B9AAFE75FDEF393A6346 /* AppModel+Lifecycle.swift */,
+				7F3436A4D133B7A5CB3237F9 /* AppModel+Pairing.swift */,
+				C0F40439B6202F80235567AA /* AppModel+Simulation.swift */,
+				533373357EA32AC5647CDB85 /* AppModel.swift */,
+				4C65A5D5EC3455B7F2858F70 /* WaypointApp.swift */,
+				613818936CCDA95D0547FC1D /* CellularHandoffState.swift */,
+				A39648E6625E8846F1C00161 /* CellularLaunchState.swift */,
+				2A4E36C30896B5D55315CFD2 /* SelectedCoordinate.swift */,
+				B272544BBE822049F215B331 /* SetupState.swift */,
+				D44052EAD7137DEFD74D47B4 /* SimulationEvent.swift */,
+				F4F0AB59DD704261B6687BC4 /* BackgroundKeepAlive.swift */,
+				87E39FDAE22AECD201EA9B71 /* CellularPathMonitor.swift */,
+				81A3539C3432AD8702DE44F4 /* DeveloperImageStore.swift */,
+				86A3D6D57CF17848B7F08C4C /* DeviceBridge.swift */,
+				441EFEF49AFA11212E95EC83 /* PairingFileStore.swift */,
+				13AD8E2948AC1A281F60B18A /* PlaceSearchController.swift */,
+				1F291728699AEF7CBA31FF50 /* SimulationNotificationMonitor.swift */,
+				CC9C05497A3CBA62866C442A /* CellularStartView+Actions.swift */,
+				6ADF4A4A66F5E8180377C97F /* CellularStartView+Presentation.swift */,
+				95CCF75524A4CFFDF779627E /* CellularStartView.swift */,
+				2826A86E3D573821C45E3A8C /* MapSpoofView+Behavior.swift */,
+				27C97ED68303547B06424000 /* MapSpoofView+Content.swift */,
+				37547ABEF54A3AA5EB5DC76E /* MapSpoofView+Controls.swift */,
+				F5B042AA6F24231ECEFA02C8 /* MapSpoofView.swift */,
+				BA4B89D801B76078829E11C6 /* RootView.swift */,
+				1EFC87EE4F56BBC46F22C125 /* SetupView.swift */,
+				D59CE1C5A92B47FACFB4032E /* AppIcon20x20.png */,
+				E9C8CBD5034EB02B3B22CA8B /* AppIcon83.5x83.5@2x.png */,
+				D939A4DE5EE01BFC32FA4A4E /* AppIcon20x20@2x.png */,
+				8D23780BBFBB4ECDEAD84567 /* AppIcon76x76.png */,
+				D2627BEF0F58AB8D41E85940 /* AppIcon20x20@3x.png */,
+				0F3653A5D7560F5229EDF80C /* AppIcon29x29.png */,
+				EA595F051B65A115C00CE817 /* AppIcon60x60@2x.png */,
+				59CA3C1AE4FA0EA2413F1C76 /* AppIcon29x29@2x.png */,
+				024775DD689185BA33799DD9 /* AppIcon40x40@3x.png */,
+				4B258B9E998D0B87743A2A10 /* AppIcon40x40@2x.png */,
+				346F9123901700BF4C5E4B1B /* AppIcon29x29@3x.png */,
+				1DE0309E107705D822AE7A20 /* AppIcon60x60@3x.png */,
+				DEDF6D65324EA85ACB2A475B /* AppIcon76x76@2x.png */,
+				46F3F5EA120347BFBEA0AFD5 /* AppIcon40x40.png */,
+			);
+			sourceTree = "<group>";
+		};
+		DF7C492F7DF05D89B165A1D3 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				96AB391AA882928890A3CF8B /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B3093347C6BB81C15C8091E9 /* Drift */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AFEA1214C8E7C4DBC570C21C /* Build configuration list for PBXNativeTarget "Drift" */;
+			buildPhases = (
+				FFDFEA13269F40FB845055D9 /* Sources */,
+				F42725EBEBFA1E083D20A39B /* Frameworks */,
+				ABA1D40D17885781C927DA87 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Drift;
+			productName = Drift;
+			productReference = 453393235A67111FD941AB80 /* Drift.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A9FA370AC2F30A0903C61043 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = E7E236A70AD9FD5FF661CE21 /* Build configuration list for PBXProject "Drift" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 690AA3107267C9EC3C6C3AF4;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 08F67A927DDFC5D717F65375 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B3093347C6BB81C15C8091E9 /* Drift */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		ABA1D40D17885781C927DA87 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D3D2F2FE6F23DD0A5277F8DD /* AppIcon20x20.png in Resources */,
+				9E33EB0E6839FF53E9A32871 /* AppIcon83.5x83.5@2x.png in Resources */,
+				A5230B09941ACF9405DF5AD1 /* AppIcon20x20@2x.png in Resources */,
+				A76E99CC50D80A8B366BF091 /* AppIcon76x76.png in Resources */,
+				123A97DF75583260A1C115EC /* AppIcon20x20@3x.png in Resources */,
+				01524967C32F64B7C8F4078C /* AppIcon29x29.png in Resources */,
+				71B60BEB1561EA612FD0FA4B /* AppIcon60x60@2x.png in Resources */,
+				C401173B33D040B32E8BBB5F /* AppIcon29x29@2x.png in Resources */,
+				47F2A38E286A38ADEE8AFA8A /* AppIcon40x40@3x.png in Resources */,
+				6C410C6615A464990E1E3F10 /* AppIcon40x40@2x.png in Resources */,
+				790C5B9F2D0C9FF5A698699A /* AppIcon29x29@3x.png in Resources */,
+				2BEE27B0CC4EED4999C0EE02 /* AppIcon60x60@3x.png in Resources */,
+				7DD2F4F8257A39DD87D8D673 /* AppIcon76x76@2x.png in Resources */,
+				9A4F63C1FD90812A4A150245 /* AppIcon40x40.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FFDFEA13269F40FB845055D9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				07252FCFC030559B09A62510 /* AppModel+CellularHandoff.swift in Sources */,
+				1F7923D62FB8322D4487D43F /* AppModel+DeviceSetup.swift in Sources */,
+				C3BAE2F1BBB8246BA80D9E70 /* AppModel+GuidedLaunch.swift in Sources */,
+				C5EEFBF21F821B1D5929D59F /* AppModel+GuidedStart.swift in Sources */,
+				A5556574B9F9F83CBE2709D0 /* AppModel+Lifecycle.swift in Sources */,
+				4F6B3F00052DF611F70B44DD /* AppModel+Pairing.swift in Sources */,
+				F807EFFB26FA57871EE84C42 /* AppModel+Simulation.swift in Sources */,
+				1D1B314ED2823C467CBB523E /* AppModel.swift in Sources */,
+				6CE09DC0B4EBA1BCAD919C05 /* WaypointApp.swift in Sources */,
+				EADA10D3B20780AE4D04D7E5 /* CellularHandoffState.swift in Sources */,
+				AA2B0E1D7197F7D70092E3C3 /* CellularLaunchState.swift in Sources */,
+				BF322D46C4C9DF4808236FE0 /* SelectedCoordinate.swift in Sources */,
+				B16830CCAE052EC60A49A37A /* SetupState.swift in Sources */,
+				802EBB327BD197F8E8F1DB88 /* SimulationEvent.swift in Sources */,
+				AC1458AF2CF0FE647A2BFBDF /* BackgroundKeepAlive.swift in Sources */,
+				8B1CC4C0DB20741E1AEF090B /* CellularPathMonitor.swift in Sources */,
+				6A27CB3E5EC68C09638D20C0 /* DeveloperImageStore.swift in Sources */,
+				CE7F4715982CE416EC26DE63 /* DeviceBridge.swift in Sources */,
+				4AA508441457FB0015F92B91 /* PairingFileStore.swift in Sources */,
+				6D61D023AD7494F504C7C977 /* PlaceSearchController.swift in Sources */,
+				6CC5960257D22F50288A56EC /* SimulationNotificationMonitor.swift in Sources */,
+				C2F2907C386E0112FAD87F06 /* CellularStartView+Actions.swift in Sources */,
+				7B84F7E566EF293CC4722A2F /* CellularStartView+Presentation.swift in Sources */,
+				3F45DEC9EA5442215E09C6D8 /* CellularStartView.swift in Sources */,
+				6871081D40D604F770169771 /* MapSpoofView+Behavior.swift in Sources */,
+				0CBD832ED73B43C869DB2ED9 /* MapSpoofView+Content.swift in Sources */,
+				8D4522CFDBAE6B73EA48182C /* MapSpoofView+Controls.swift in Sources */,
+				59B23BB8FCF78D56C39FD69A /* MapSpoofView.swift in Sources */,
+				0BC746DF3C867CE52D832F24 /* RootView.swift in Sources */,
+				C1440D56F1AFB3392B267239 /* SetupView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1F4D6D604F6A1452B036BF44 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		61B3E7BFA9F42BC975249DDE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 12;
+				INFOPLIST_FILE = Waypoint/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				LIBRARY_SEARCH_PATHS = "\"$(PROJECT_DIR)/Vendor/ios27\"";
+				MARKETING_VERSION = 1.0.5;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lidevice_ffi",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.drift.personal;
+				SDKROOT = iphoneos;
+				SWIFT_INCLUDE_PATHS = "\"$(PROJECT_DIR)/Vendor/ios27\"";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		720CA4F9EAE6A9CCAD81B7AB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8081B13360A436B180DD97C7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 12;
+				INFOPLIST_FILE = Waypoint/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				LIBRARY_SEARCH_PATHS = "\"$(PROJECT_DIR)/Vendor/ios27\"";
+				MARKETING_VERSION = 1.0.5;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lidevice_ffi",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.drift.personal;
+				SDKROOT = iphoneos;
+				SWIFT_INCLUDE_PATHS = "\"$(PROJECT_DIR)/Vendor/ios27\"";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AFEA1214C8E7C4DBC570C21C /* Build configuration list for PBXNativeTarget "Drift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				61B3E7BFA9F42BC975249DDE /* Release */,
+				8081B13360A436B180DD97C7 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E7E236A70AD9FD5FF661CE21 /* Build configuration list for PBXProject "Drift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				720CA4F9EAE6A9CCAD81B7AB /* Debug */,
+				1F4D6D604F6A1452B036BF44 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A9FA370AC2F30A0903C61043 /* Project object */;
+}

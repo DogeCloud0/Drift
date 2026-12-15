@@ -1,0 +1,42 @@
+--- a/idevice-ffi/Cargo.toml
++++ b/idevice-ffi/Cargo.toml
+@@ -5,7 +5,7 @@
+ 
+ 
+ [dependencies]
+-idevice = { git = "https://github.com/jkcoxson/idevice.git", rev = "7bd551c16c6dd2e058740d85a2d9399a51a776e9", default-features = false }
++idevice = { path = "../idevice", default-features = false }
+ futures = { version = "0.3", optional = true }
+ tracing = { version = "0.1.41" }
+ tracing-subscriber = { version = "0.3.20", features = ["env-filter"] }
+@@ -127,7 +127,7 @@
+ cbindgen = "0.29.0"
+ 
+ [lib]
+-crate-type = ["rlib"]
++crate-type = ["staticlib"]
+ 
+ # Only for builds where this crate is the root, which is how build.rs's cbindgen
+ # runs `cargo metadata`: there the pinned git idevice would be resolved, which
+--- a/idevice-ffi/src/tunnel_provider.rs
++++ b/idevice-ffi/src/tunnel_provider.rs
+@@ -886,12 +886,13 @@
+         let conn = RpPairingSocket::new(stream);
+ 
+         let mut rpc = RemotePairingClient::new(conn, &host);
+-        rpc.connect(rpf, async || get_pin(pin_callback, &ctx))
+-            .await
+-            .map_err(|e| {
+-                warn!("tunnel dial: pair-verify against {socket_addr} failed: {e:?}");
+-                TunnelFailure::new(TunnelFailureKind::TunnelFailurePairVerify, e)
+-            })?;
++        // Drift imports an existing remote record. Never silently attempt a new pairing.
++        rpc.attempt_pair_verify().await.map_err(|e| TunnelFailure::new(
++            TunnelFailureKind::TunnelFailureRsdUnreachable,
++            IdeviceError::InternalError(format!("Initial pairing greeting: {e}"))))?;
++        rpc.validate_pairing(rpf).await.map_err(|e| TunnelFailure::new(
++            TunnelFailureKind::TunnelFailurePairVerify,
++            IdeviceError::InternalError(format!("Record verification: {e}"))))?;
+ 
+         finish_tunnel(&mut rpc, socket_addr, &extras).await
+     });

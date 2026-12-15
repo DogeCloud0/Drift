@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://tile.openstreetmap.org; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'">
+<link rel="stylesheet" href="leaflet.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#11151e;color:#f7f8fc;font:15px system-ui;display:flex;flex-direction:column;height:100vh}
+header,.row{display:flex;align-items:center;gap:8px}header{padding:9px 17px;justify-content:space-between}b{color:#46e1cb;font-size:25px;letter-spacing:-1px}
+button,input,select{font:600 14px system-ui;min-width:0;border:0;border-radius:13px;padding:12px;color:white;background:#262c3b}button:active{opacity:.7}
+button.on,#start{background:#7258ec}#start{flex:1.6;font-size:16px}#stop{color:#49dfc9;flex:1.2}
+#map{flex:1;min-height:155px;background:#202933}.leaflet-tile-pane{filter:invert(1) hue-rotate(178deg) brightness(.87) saturate(.75)}
+main{padding:15px;display:grid;gap:10px;max-height:56vh;overflow:auto}
+.row>*{flex:1}#coord{flex:3;font-weight:400}#info,small{color:#adb8ce;font-variant-numeric:tabular-nums;font-size:13px}
+#status{color:#54e4ce;font-size:14px}#help{padding:16px;line-height:1.5;background:#1a2030;overflow:auto;max-height:42vh}
+.dot{border:2px solid white;background:#7258ec;border-radius:50%;text-align:center;color:white;font:bold 13px/24px system-ui;box-shadow:0 3px 9px #0006}
+[hidden]{display:none!important}.leaflet-control-attribution{font-size:10px}
+</style></head><body>
+<header><b>➤ Drift</b><button id="setup">Setup</button></header>
+<div id="help" hidden>Enable Developer options, open <strong>Select mock location app</strong> and choose Drift. Turn on Location. Allow location while using Drift, then press Start again. Allow notifications for the stop shortcut. Mock GPS is visible to other apps. Tap Restore GPS when finished.<p>Tap the map or enter coordinates. Route joins points with straight segments and holds the last point. Map tiles come from OpenStreetMap.</p><div class="row"><button onclick="Android.settings()">Developer options</button><button onclick="Android.notifyMe()">Notifications</button></div></div>
+<div id="map"></div>
+<main>
+<div class="row"><button id="pin">Single pin</button><button id="route">Route</button><select id="speed" aria-label="Speed"><option value="5">5 km/h</option><option value="15">15 km/h</option><option value="40">40 km/h</option><option value="80">80 km/h</option></select></div>
+<div class="row"><input id="coord" placeholder="Latitude, longitude" aria-label="Coordinates"><button id="add">Add</button></div>
+<div id="info"></div>
+<div class="row"><button id="undo">Undo</button><button id="reset">Reset</button><button id="save">Save</button><button id="load">Load</button></div>
+<div id="status"></div>
+<div class="row"><button id="start">Start</button><button id="stop" onclick="Android.stop()">Restore GPS</button></div>
+<small>Edits apply on Start. Save keeps one plan on this phone.</small>
+</main>
+<script src="leaflet.js"></script><script>
+const el=id=>document.getElementById(id),map=L.map('map',{attributionControl:false}).setView([25.057145,121.524092],13);
+L.control.attribution({prefix:false}).addTo(map);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'}).addTo(map);
+const layers=L.layerGroup().addTo(map);
+let pts=[],route=false;
+function report(s){el('status').textContent=s}
+function draw(){
+ layers.clearLayers();el('speed').hidden=!route;
+ el('pin').classList.toggle('on',!route);el('route').classList.toggle('on',route);
+ let km=0;
+ L.polyline(pts,{color:'#58edcb',weight:5}).addTo(layers);
+ pts.forEach((p,i)=>{if(i)km+=map.distance(pts[i-1],p)/1000;
+ L.marker(p,{icon:L.divIcon({className:'dot',html:String(i+1),iconSize:[28,28]})}).addTo(layers)});
+ el('info').textContent=!pts.length?'Tap the map to place a point':route?pts.length+' stops  ·  '+km.toFixed(2)+' km  ·  '+Math.ceil(km*60/+el('speed').value)+' min':pts[0].map(x=>x.toFixed(6)).join(', ');
+}
+function add(p){if(route&&pts.length>=500)return report('500 points maximum');pts=route?pts.concat([p]):[p];draw()}
+map.on('click',e=>{let p=e.latlng.wrap();add([p.lat,p.lng])});
+el('add').onclick=()=>{let a=el('coord').value.split(',').map(x=>x.trim());if(a.length!==2||!a.every(x=>x&&Number.isFinite(+x))||Math.abs(+a[0])>90||Math.abs(+a[1])>180)return report('Enter latitude, longitude in decimal degrees');let p=a.map(Number);add(p);map.setView(p,15);el('coord').value=''};
+el('setup').onclick=()=>{el('help').hidden=!el('help').hidden;map.invalidateSize()};
+el('pin').onclick=()=>{route=false;pts=pts.slice(-1);draw()};
+el('route').onclick=()=>{route=true;draw()};
+el('speed').onchange=draw;
+el('undo').onclick=()=>{pts.pop();draw()};
+el('reset').onclick=()=>{pts=[];draw()};
+el('save').onclick=()=>{if(!pts.length)return;localStorage.plan=JSON.stringify([pts,route,el('speed').value]);report('Plan saved • '+Android.state())};
+el('load').onclick=()=>{if(!localStorage.plan)return report('No saved plan');let a=JSON.parse(localStorage.plan);pts=a[0];route=a[1];el('speed').value=a[2];draw();map.fitBounds(pts,{maxZoom:16,padding:[25,25]})};
+el('start').onclick=()=>{if(pts.length<(route?2:1))return report(route?'Choose at least two stops':'Choose a pin');Android.start(JSON.stringify(pts),+el('speed').value);setTimeout(()=>report(Android.state()),400)};
+window.addEventListener('resize',()=>map.invalidateSize());
+draw();report(Android.state());
+</script></body></html>
