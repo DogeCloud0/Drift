@@ -5,8 +5,7 @@ from xml.etree import ElementTree as ET
 root=Path(__file__).resolve().parents[1]
 os.chdir(root)
 sys.dont_write_bytecode=True
-sys.path.insert(0,str(root/'apps/windows'))
-from route import gpx, coords
+from apps.windows.route import gpx, coords
 if not __debug__: raise SystemExit('Run without Python optimization')
 for f in ['Drift.code-workspace','.vscode/tasks.json']:
     json.loads(Path(f).read_text())
@@ -30,6 +29,15 @@ for row in Path('downloads/SHA256SUMS').read_text().splitlines():
             assert not re.search(rb'(/Users/|BEGIN [A-Z ]*PRIVATE KEY|github_pat_|ghp_[A-Za-z0-9]{30})',z.read(p)),p
     print('OK',name)
 assert not expected
+signing_cert='70D80A2880529C2F56B348D9EA672A33DA7C1AC397730C9D6D7512636DFCE0C1'
+if shutil.which('openssl'):
+    with zipfile.ZipFile('downloads/Drift-Android.apk') as z:
+        block=z.read('META-INF/DRIFT.RSA')
+    certs=subprocess.run(['openssl','pkcs7','-inform','DER','-print_certs'],input=block,capture_output=True,check=True).stdout
+    shown=subprocess.run(['openssl','x509','-noout','-fingerprint','-sha256'],input=certs,capture_output=True,check=True).stdout
+    assert re.sub(rb'[^0-9A-F]',b'',shown.split(b'=',1)[1]).decode()==signing_cert,'APK signing certificate changed'
+    print('OK Android signing certificate',signing_cert)
+else: print('Skipped Android signing certificate (openssl missing)')
 route=ET.fromstring(gpx([(0,179.999),(0,-179.999)],10))
 points=route.findall('.//{*}trkpt')
 assert 20<len(points)<26 and all(abs(float(p.get('lon')))>179 for p in points)
