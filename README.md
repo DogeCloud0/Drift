@@ -13,6 +13,14 @@ A personal project by [@DogeCloud0](https://github.com/DogeCloud0) for testing h
 
 Already downloaded the repository? The same files are in [downloads](downloads/). Compare their [SHA-256 checksums](downloads/SHA256SUMS) before installing.
 
+Those checksums ship next to the files they describe, so they prove a download arrived intact — not who built it. The signing key is the anchor that carries across releases. Check the Android APK with `apksigner verify --print-certs Drift-Android.apk` and expect:
+
+```
+70:D8:0A:28:80:52:9C:2F:56:B3:48:D9:EA:67:2A:33:DA:7C:1A:C3:97:73:0C:9D:6D:75:12:63:6D:FC:E0:C1
+```
+
+Android refuses an update signed by a different key, so a mismatch means the file did not come from this project. The macOS app is ad hoc signed and has no such identity — build it from `apps/macos/Source` if you would rather not trust a prebuilt binary.
+
 ## What works where
 
 | Feature | Android | iPhone | macOS | Windows |

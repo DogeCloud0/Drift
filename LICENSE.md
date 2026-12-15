@@ -17,6 +17,6 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ## Other components
 
 - The iOS app derives from [Waypoint](https://github.com/raph559/WaypointApp). Its source and Drift's changes to the app are under [AGPL-3.0](apps/ios/LICENSE).
-- The separate build-time patch for [SideInstaller by FrizzleM](https://github.com/FrizzleM/SideInstaller) is subject to [its license](apps/ios/bridge/LICENSE.md). Changes and the pinned source are documented in the [iOS guide](apps/ios/README.md). No SideInstaller release or compiled iOS bridge is distributed.
+- The separate build-time patch for [SideInstaller by FrizzleM](https://github.com/FrizzleM/SideInstaller) is subject to [its license](apps/ios/bridge/LICENSE.md). `build-bridge.sh` fetches a [pinned fork](https://github.com/peixl/sideinstaller/tree/2ad2227afb82fe3b0a5b260a0d1ec48c3c86fc4b) rather than the upstream repository; both the fork and Drift's changes are documented in the [iOS guide](apps/ios/README.md). No SideInstaller release or compiled iOS bridge is distributed.
 - [Leaflet](https://leafletjs.com) retains its [BSD license](apps/android/assets/LICENSE). Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 - [pymobiledevice3](https://github.com/doronz88/pymobiledevice3), [TkinterMapView](https://github.com/TomSchimansky/TkinterMapView), Clash Mi, idevice_pair and Apple tooling are external dependencies. Their respective licenses apply.
